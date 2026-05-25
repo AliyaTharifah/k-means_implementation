@@ -34,7 +34,7 @@ Fungsi: Menunjukkan keberhasilan algoritma K-Means dalam memetakan dan memisahka
 
 # Go!Track Clustering using K-Means
 
-Proyek ini mengimplementasikan algoritma *Unsupervised Learning* **K-Means Clustering** untuk mengelompokkan data geospasial perjalanan taksi di kota New York berdasarkan koordinat penjemputan dari dataset *GPS Trajectories (Go!Track)*.
+Implementasi algoritma *Unsupervised Learning* **K-Means Clustering** untuk mengelompokkan data geospasial perjalanan taksi di kota New York berdasarkan koordinat penjemputan dari dataset *GPS Trajectories (Go!Track)*.
 
 ## Alur Implementasi
 
